@@ -1,7 +1,11 @@
-## Hi there 👋
+<img width="2160" height="382" alt="Chocobo Banner" src="https://github.com/user-attachments/assets/b7f185fb-199e-414f-b716-31367aa80ded" />
+
+## Welcome!
 
 <!--
 **BlackChocobo16/BlackChocobo16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+I'm keeping this for now for inspiration -Chocobo
 
 Here are some ideas to get you started:
 
@@ -14,3 +18,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm a frontend web developer passionate about many things like creating ✨aesthetic✨ desings and using my creativity to make a lot of random projects of various things I like.
