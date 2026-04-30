@@ -18,4 +18,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I'm a frontend web developer passionate about many things like creating ✨aesthetic✨ desings and using my creativity to make a lot of random projects of various things I like.
+I'm a front-end software developer who likes to do random projects related to various things I like and spend my free time either drawing, coding, writing or editing.
+
+The banner used above is made by me.
+
+## Currently working on:
+
+### [Miiboard](https://github.com/BlackChocobo16/miiboard) 
+A blog-like website theme for posting about gaming related subjects inspired after Nintendo's Miiverse web layout.
+
+It is currenly hosted via GitHub Pages [here](https://blackchocobo16.github.io/miiboard/), I will soon create an empty layout for an easier use in case anyone wants to make their own Miiboard.
